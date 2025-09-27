@@ -1,0 +1,131 @@
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #d3f4c2;
+  color: #343a40;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Brand Styling */
+a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+  color: #0056b3;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+/* General Link Styling */
+a {
+  color: #0056b3;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #004080;
+  text-decoration: underline;
+}
+
+/* Primary Button Styling */
+.btn-primary {
+  color: #fff;
+  background-color: #007bff;
+  border-color: #007bff;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #004080;
+}
+
+/* Active Nav-Pills Styling */
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+  color: #fff;
+  background-color: #007bff;
+  border-color: #007bff;
+  border-radius: 5px;
+}
+
+/* Border Top and Bottom Styling */
+.border-top {
+  border-top: 1px solid #dee2e6;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Box Shadow Styling */
+.box-shadow {
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+}
+
+/* Accept Policy Button Styling */
+button.accept-policy {
+  font-size: 1rem;
+  line-height: inherit;
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button.accept-policy:hover {
+  background-color: #218838;
+}
+
+/* Footer Styling */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+  background-color: #343a40;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  a.navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .btn-primary {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  button.accept-policy {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    line-height: 40px;
+    padding: 5px 0;
+  }
+ 
+}
+h1{
+  text-align: center;
+}
+.card-body{
+  background-color:aliceblue;
+  
+}
+a{
+  color:white;
+}

@@ -1,0 +1,11 @@
+@model  Etkinlik
+@{
+    ViewData["Title"] = DuyuruDetay;
+}
+<h1>@Model.EtkinlikAd</h1>
+<p>@Model.Yer</p>
+<div>
+    <img src="@Model.Gorsel" alt="DuyuruDetay" width="100%">
+</div>
+<p>@Html.Raw(Model.Detay)</p>
+<p>@Model.TarihSaat</p>

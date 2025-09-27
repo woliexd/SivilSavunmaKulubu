@@ -1,0 +1,61 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging;
+
+namespace SivilSavunmaKulubu.Controllers
+{
+    [Authorize(Roles = "Duyurular")]
+    public class DuyuruController : Controller
+    {
+        //yerel değişken olarak veritabanı işlemleri yapan nesne tanımlanıyor
+        private ApplicationDbContext contex;
+        public DuyuruController(ApplicationDbContext _context)
+        {//Dependecy Injection
+         //Veritabanı işlemleri için ilgili sınıfın enjekte diyoruz
+            contex = _context;
+        }
+
+        public IActionResult Index()
+        {
+            return View(contex.Duyurular.ToList());
+        }
+
+        public IActionResult Ekle()
+        {
+            Duyuru m = new Duyuru();
+            return View(m);
+        }
+        [HttpPost]
+        public async Task<IActionResult> Ekle(Duyuru m)
+        {
+            try
+            {
+                if (ModelState.IsValid)
+                {
+                    contex.Duyurular.Add(m);
+                    await contex.SaveChangesAsync();
+                    return RedirectToAction("Index");
+                }
+            }
+            catch (System.Exception istisna)
+            {
+                string mesaj = (istisna.InnerException == null)
+                ? istisna.Message : istisna.InnerException.Message;
+                ModelState.AddModelError("", mesaj);
+            }
+            return View(m);
+        }
+         [HttpGet]
+        public async Task<IActionResult> Duzenle(int Id)
+        {
+            var duyuru = await contex.Duyurular.FindAsync(Id);
+            if (duyuru == null) return NotFound();
+            return View(duyuru);
+        }
+    }
+}

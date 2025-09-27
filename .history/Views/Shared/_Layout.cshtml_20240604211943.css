@@ -1,0 +1,89 @@
+﻿html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* İçerik bölümünün kalan alanı doldurmasını sağlayın */
+.container {
+  flex: 1;
+}
+
+/* Footer Stil */
+footer {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #e7e7e7;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Sosyal Medya İkonları İçin Stil */
+.social-media a {
+  color: #6c757d;
+  margin: 0 10px;
+  font-size: 1.2em;
+  transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+  color: #007bff;
+}
+.navbar {
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: #643210;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff;
+  background-color: #643210;
+  border-radius: 5px;
+}
+
+.nav-link.active {
+  color: #fff;
+  background-color: #643210;
+  border-radius: 5px;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  color: #ffffff;
+}

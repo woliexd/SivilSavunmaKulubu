@@ -1,0 +1,25 @@
+﻿@model AnasayfaModel
+@{
+    ViewData["Title"] = "Yeşilay Klübü ";
+}
+<h1>Duyurular</h1>
+<div class="row">
+    @if (Model.DuyuruListesi != null)
+        foreach (var item in Model.DuyuruListesi)
+        {
+            <div class="col-4">
+                <h3>
+                    <a 
+                    asp-action="DuyuruDetay" 
+                    asp-route-id="@item.Id" 
+                    asp-controller="Home"> 
+                    @item.Baslik
+                    </a>
+                </h3>
+                <p>@item.KisaBilgi</p>
+                <span>
+                    @item.EklenmeTarihi.ToShortDateString()
+                </span>
+            </div>
+        }
+</div>

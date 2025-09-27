@@ -1,0 +1,103 @@
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #d3f4c2;
+  color: #343a40;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.navbar {
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #fff;
+  background-color: #007bff;
+  border-radius: 5px;
+}
+
+.nav-link {
+  color: #333;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff;
+  background-color: #007bff;
+  border-radius: 5px;
+}
+
+.nav-link.active {
+  color: #fff;
+  background-color: #007bff;
+  border-radius: 5px;
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler-icon {
+  color: #333;
+}
+
+/* İçerik Bölümü */
+main {
+  padding: 20px 0;
+}
+
+/* Footer Stil */
+footer {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #e7e7e7;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.social-media {
+  margin-top: 10px;
+}
+
+.social-media a {
+  color: #6c757d;
+  margin: 0 10px;
+  font-size: 1.2em;
+(108 satır kaldı)
